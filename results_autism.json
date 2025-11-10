@@ -1,0 +1,45 @@
+{
+  "child_name": "TestChild",
+  "child_age": 6,
+  "child_gender": "male",
+  "video_path": "D:\\Developpement\\python\\NeuroCam\\video_input\\boy2.mp4",
+  "features": {
+    "dominant_emotion": "happy",
+    "emotion_dist": {
+      "neutral": 0.21666666666666667,
+      "happy": 0.48333333333333334,
+      "sad": 0.2833333333333333,
+      "angry": 0.016666666666666666
+    },
+    "eye_contact_score": 0.7951807228915663,
+    "face_presence": 0.963855421686747,
+    "blink_rate_per_min": 18.072289156626507,
+    "repetitive_score": 0.3640701472759247,
+    "audio_present": false,
+    "speech_rate": 0.0,
+    "word_count": 0,
+    "mfcc_mean": [],
+    "f0_mean": 0.0,
+    "energy": 0.0,
+    "asr_text": ""
+  },
+  "prediction": {
+    "final_score": 0.31148203069463276,
+    "label": "NEGATIVE",
+    "rule_score": 0.31148203069463276,
+    "ml_prob": null,
+    "indicators": {
+      "eye": 0.20481927710843373,
+      "repetitive": 0.3640701472759247,
+      "emotion": 0.5
+    }
+  },
+  "speech_difficulty": 0.0,
+  "eye_contact_issue": 0.205,
+  "tracking_difficulty": 0.364,
+  "repetitive_behavior": 0.364,
+  "emotion": "happy",
+  "autism_score": 0.311,
+  "label": "NEGATIVE",
+  "timestamp": "2025-08-12 16:09:54"
+}

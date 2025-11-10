@@ -1,0 +1,19 @@
+{
+  "child_name": "TestChild",
+  "child_age": 6,
+  "child_gender": "male",
+  "child_id": 1,
+  "video_id": 15,
+  "video_path": "D:\\Developpement\\python\\NeuroCam\\video_input\\boy2.mp4",
+  "used_fallback_mediapipe": false,
+  "metrics": {
+    "fixation_ratio": 0.0,
+    "saccade_rate_hz": 0.0,
+    "blink_rate_per_min": 0.0,
+    "gaze_dispersion": 0.0,
+    "gaze_center_ratio": 0.0,
+    "pupil_area_var": 0.0,
+    "eye_tracking_score": 0.0
+  },
+  "timestamp": "2025-08-13 12:46:07"
+}

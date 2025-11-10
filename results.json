@@ -1,0 +1,60 @@
+{
+    "child_name": "TestChild",
+    "child_age": 6,
+    "child_gender": "male",
+    "features": {
+        "age_estimate": 35,
+        "gender_detected": "Man",
+        "dominant_emotion": "neutral",
+        "emotion_distribution": {
+            "neutral": 64,
+            "sad": 10,
+            "fear": 1,
+            "happy": 2
+        },
+        "eye_tracking_score": 0.0,
+        "eye_tracking_summary": "blink_count=0, duration=0.0s, blink_rate_per_min=0.0",
+        "speech_text": "",
+        "speech_rate": 0.0,
+        "mfcc_mean": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "mfcc_std": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "f0_mean": 0.0,
+        "energy": 0.0,
+        "word_count": 0,
+        "repetitive_movement_score": 0.7838115692138672
+    },
+    "diagnosis": {
+        "label": false,
+        "score": 48.0,
+        "type": "Aucun",
+        "problems": "Mouvements répétitifs élevés; Faible taux de parole / communication; Peu de clins / indicateur regard faible"
+    }
+}

@@ -1,0 +1,76 @@
+{
+  "child_name": "TestChild",
+  "child_age": 6,
+  "child_gender": "male",
+  "video_path": "D:\\Developpement\\python\\NeuroCam\\video_input\\boy.mp4",
+  "features": {
+    "dominant_emotion": "happy",
+    "emotion_dist": {
+      "angry": 0.01911681815202923,
+      "disgust": 0.004783736988304178,
+      "fear": 0.05898384733465888,
+      "happy": 0.4420478684822783,
+      "sad": 0.2170696242594019,
+      "surprise": 0.0007401254920288668,
+      "neutral": 0.25725797929129873
+    },
+    "emotion_entropy_norm": 0.6758840637853126,
+    "neutral_pct": 0.25725797929129873,
+    "eye_contact_score": 0.3,
+    "face_presence": 0.35,
+    "blink_rate_per_min": 12.10704907925202,
+    "repetitive_score": 0.3218233585357666,
+    "audio_present": false,
+    "speech_rate": 0.0,
+    "word_count": 0,
+    "mfcc_mean": [
+      -211.46710205078125,
+      61.299835205078125,
+      -41.2154426574707,
+      -15.41690731048584,
+      -19.327373504638672,
+      -21.990556716918945,
+      -14.97705078125,
+      -8.744932174682617,
+      -8.767069816589355,
+      -11.587322235107422,
+      -12.942249298095703,
+      -5.349535942077637,
+      -8.554479598999023
+    ],
+    "f0_mean": 577.1872804626643,
+    "energy": 0.04087812080979347,
+    "asr_text": "",
+    "vad_ratio": 0.0,
+    "head_yaw_abs_mean": 0.0,
+    "head_pitch_abs_mean": 0.0,
+    "head_roll_abs_mean": 0.0,
+    "gaze_center_ratio": 0.0,
+    "face_visible_ratio2": 0.0
+  },
+  "prediction": {
+    "final_score": 0.4156190964035037,
+    "label": "NÉGATIF",
+    "rule_score": 0.4156190964035037,
+    "ml_prob": null,
+    "indicators": {
+      "eye": 0.79,
+      "headpose": 0.0,
+      "repetitive": 0.3218233585357666,
+      "emotion": 0.290686957752993
+    }
+  },
+  "emotion": "happy",
+  "autism_score": 0.416,
+  "autism_score_percent": 41.6,
+  "label": "NÉGATIF",
+  "attribution_fr": {
+    "Contact visuel faible": 67.9,
+    "Orientation de la tête anormale": 0.0,
+    "Comportements répétitifs": 22.1,
+    "Expression faciale peu variée/neutre": 10.0
+  },
+  "autism_type_fr": "Profil social-communication",
+  "autism_severity_fr": "modérée",
+  "timestamp": "2025-08-12 16:58:02"
+}
